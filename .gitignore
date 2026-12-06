@@ -1,0 +1,28 @@
+# Local Vercel state and generated deployment output
+.vercel/
+blood-buddy-main/.vercel/
+
+# Dependencies and generated build artifacts
+node_modules/
+blood-buddy-main/node_modules/
+blood-buddy-main/dist/
+blood-buddy-main/.output/
+blood-buddy-main/.vinxi/
+blood-buddy-main/.tanstack/
+blood-buddy-main/.nitro/
+blood-buddy-main/.wrangler/
+
+# Local environment and logs
+.env
+.env.*
+!.env.example
+*.local
+.dev.vars
+*.log
+npm-debug.log*
+
+# Editors and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,12 @@
+{
+  "name": "hemohelp-workspace",
+  "private": true,
+  "scripts": {
+    "dev": "cd blood-buddy-main && npm run dev",
+    "build": "cd blood-buddy-main && npm run build",
+    "vercel-build": "npm --prefix blood-buddy-main run build && node scripts/copy-vercel-output.mjs",
+    "preview": "cd blood-buddy-main && npm run preview",
+    "lint": "cd blood-buddy-main && npm run lint",
+    "format": "cd blood-buddy-main && npm run format"
+  }
+}
